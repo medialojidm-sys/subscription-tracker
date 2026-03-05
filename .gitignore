@@ -34,6 +34,10 @@ yarn-error.*
 .env
 .env*.local
 
+# EAS / Store credentials
+google-service-account.json
+*.keystore
+
 # typescript
 *.tsbuildinfo
 
